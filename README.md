@@ -24,12 +24,12 @@ python/
 
 | Category        | Count   |
 |-----------------|---------|
-| Easy            | 205     |
+| Easy            | 206     |
 | Medium          | 444     |
 | Hard            | 130     |
 | Meta problems   | 18      |
 | Self challenges | 4       |
-| **Total**       | **801** |
+| **Total**       | **802** |
 
 Files are typically named by LeetCode problem number and slug (for example `3742_max_path_score_in_a_grid.py`). Non-LeetCode problems use descriptive filenames.
 
