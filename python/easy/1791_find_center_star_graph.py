@@ -1,8 +1,8 @@
 class Solution:
+    # The center is the only node shared by the first two edges.
+    # Time O(1)
+    # Space O(1)
     def findCenter(self, edges: list[list[int]]) -> int:
-        # The center is the only node shared by the first two edges.
-        # Time O(1)
-        # Space O(1)
         if edges[0][0] == edges[1][0] or edges[0][0] == edges[1][1]:
             return edges[0][0]
         return edges[0][1]
